@@ -838,7 +838,7 @@
         <jnats.version>1.0</jnats.version>
 
         <httpclient.version>4.5.3</httpclient.version>
-        <jackson.version>2.9.7</jackson.version>
+        <jackson.version>2.12.7.1</jackson.version>
         <neuroph.version>2.92</neuroph.version>
         <serenity.version>1.9.26</serenity.version>
         <serenity.jbehave.version>1.41.0</serenity.jbehave.version>
@@ -906,7 +906,7 @@
         <jgrapht.version>1.0.1</jgrapht.version>
         <docx4j.version>3.3.5</docx4j.version>
         <jaxb-api.version>2.1</jaxb-api.version>
-        <bouncycastle.version>1.58</bouncycastle.version>
+        <bouncycastle.version>1.70</bouncycastle.version>
         <jersey.version>1.19.4</jersey.version>
         <javalin.version>1.6.0</javalin.version>
         <fugue.version>4.5.1</fugue.version>
