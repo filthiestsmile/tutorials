@@ -55,7 +55,7 @@
         <fastutil.version>8.1.0</fastutil.version>
         <colt.version>1.2.0</colt.version>
         <commons-lang3.version>3.8.1</commons-lang3.version>
-        <assertj.version>3.11.1</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
     </properties>
 
 </project>
