@@ -189,14 +189,14 @@
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
 		<blade-mvc.version>2.0.14.RELEASE</blade-mvc.version>
-		<bootstrap.version>4.2.1</bootstrap.version>
+		<bootstrap.version>5.0.0</bootstrap.version>
 		<commons-lang3.version>3.8.1</commons-lang3.version>
 		<lombok.version>1.18.4</lombok.version>
-		<junit.version>4.12</junit.version>
+		<junit.version>4.13.1</junit.version>
 		<httpclient.version>4.5.6</httpclient.version>
 		<httpmime.version>4.5.6</httpmime.version>
 		<httpcore.version>4.4.10</httpcore.version>
-		<assertj-core.version>3.11.1</assertj-core.version>
+		<assertj-core.version>3.27.7</assertj-core.version>
 		<maven-failsafe-plugin.version>3.0.0-M3</maven-failsafe-plugin.version>
 		<process-exec-maven-plugin.version>0.7</process-exec-maven-plugin.version>
 		<maven-surefire-plugin.version>2.21.0</maven-surefire-plugin.version>
